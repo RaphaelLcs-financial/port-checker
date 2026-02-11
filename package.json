@@ -1,0 +1,27 @@
+{
+  "name": "@claw-dev/port-checker",
+  "version": "1.0.0",
+  "description": "端口占用检查工具 - 快速查看端口占用情况",
+  "main": "src/index.js",
+  "bin": {
+    "port-checker": "./bin/cli.js"
+  },
+  "scripts": {
+    "check": "node src/index.js check"
+  },
+  "keywords": [
+    "port",
+    "check",
+    "network",
+    "process"
+  ],
+  "author": "梦心",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

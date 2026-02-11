@@ -1,5 +1,5 @@
 {
-  "name": "@claw-dev/port-checker",
+  "name": "@raphaellcs/port-checker",
   "version": "1.0.0",
   "description": "端口占用检查工具 - 快速查看端口占用情况",
   "main": "src/index.js",

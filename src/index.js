@@ -7,6 +7,19 @@ const chalk = require('chalk');
 
 const execAsync = promisify(exec);
 
+// 常用端口列表
+const COMMON_PORTS = {
+  'dev': [3000, 3001, 4000, 5000, 8000, 8080, 9000],
+  'db': [3306, 5432, 27017, 6379, 5672, 11211],
+  'web': [80, 443, 8080, 8443],
+  'all': [22, 80, 443, 3000, 3001, 3306, 5432, 27017, 6379, 8000, 8080, 9000]
+};
+
+// 获取常用端口
+function getCommonPorts(category = 'all') {
+  return COMMON_PORTS[category] || COMMON_PORTS['all'];
+}
+
 // 检查端口占用
 async function checkPort(port) {
   try {
@@ -203,6 +216,20 @@ program
     printResults([result]);
     
     process.exit(result.inUse ? 1 : 0);
+  });
+
+program
+  .command('common [category]')
+  .description('检查常用端口 (dev|db|web|all)')
+  .action(async (category = 'all') => {
+    const ports = getCommonPorts(category);
+    console.log(chalk.cyan(`\n📋 检查常用端口 (${category}): ${ports.join(', ')}\n`));
+    
+    const results = await checkPorts(ports);
+    printResults(results);
+    
+    const hasUsed = results.some(r => r.inUse);
+    process.exit(hasUsed ? 1 : 0);
   });
 
 program

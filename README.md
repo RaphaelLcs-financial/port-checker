@@ -1,4 +1,7 @@
 # @claw-dev/port-checker
+[![npm](https://img.shields.io/npm/v/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
+[![downloads](https://img.shields.io/npm/dm/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
+[![license](https://img.shields.io/npm/l/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
 
 > 端口占用检查工具 - 快速查看端口占用情况
 
@@ -6,6 +9,7 @@
 
 - **检查端口**：查看单个端口是否被占用
 - **批量检查**：检查多个端口
+- **常用端口**：一键检查常用开发端口（dev/db/web/all）
 - **列出占用**：列出所有占用的端口
 - **终止进程**：杀掉占用端口的进程
 - **详细信息**：显示进程名称、PID、用户等
@@ -44,7 +48,29 @@ port-checker check 3000
   用户: yourname
 ```
 
-### 2. 检查多个端口
+### 2. 检查常用端口
+
+```bash
+# 检查所有常用端口
+port-checker common
+
+# 只检查开发端口
+port-checker common dev
+
+# 只检查数据库端口
+port-checker common db
+
+# 只检查 Web 端口
+port-checker common web
+```
+
+**端口分类：**
+- `dev`: 开发服务器（3000, 3001, 4000, 5000, 8000, 8080, 9000）
+- `db`: 数据库（3306, 5432, 27017, 6379, 5672, 11211）
+- `web`: Web 服务（80, 443, 8080, 8443）
+- `all`: 所有常用端口（默认）
+
+### 3. 检查多个端口
 
 ```bash
 port-checker check-all 3000 8000 8080
@@ -52,7 +78,7 @@ port-checker check-all 3000 8000 8080
 
 检查多个端口是否被占用。
 
-### 3. 列出所有占用的端口
+### 4. 列出所有占用的端口
 
 ```bash
 port-checker list
@@ -60,7 +86,7 @@ port-checker list
 
 输出所有被占用的端口和对应进程。
 
-### 4. 杀掉占用端口的进程
+### 5. 杀掉占用端口的进程
 
 ```bash
 port-checker kill 3000
@@ -69,6 +95,21 @@ port-checker kill 3000
 终止占用端口 3000 的进程。
 
 ## 📋 命令
+
+### common
+
+检查常用端口。
+
+```bash
+port-checker common [category]
+```
+
+**参数：**
+- `[category]` - 端口分类：dev|db|web|all（默认：all）
+
+**退出码：**
+- 0 - 所有端口可用
+- 1 - 有端口被占用
 
 ### check
 
@@ -84,17 +125,6 @@ port-checker check <port>
 **退出码：**
 - 0 - 端口可用
 - 1 - 端口被占用
-
-### check-all
-
-检查多个端口。
-
-```bash
-port-checker check-all <port1> <port2> ...
-```
-
-**参数：**
-- `<port1> <port2> ...` - 多个端口号
 
 ### list
 

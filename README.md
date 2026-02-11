@@ -1,4 +1,4 @@
-# @claw-dev/port-checker
+# @raphaellcs/port-checker
 [![npm](https://img.shields.io/npm/v/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
 [![downloads](https://img.shields.io/npm/dm/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
 [![license](https://img.shields.io/npm/l/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)

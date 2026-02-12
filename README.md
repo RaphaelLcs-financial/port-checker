@@ -1,9 +1,15 @@
 # @raphaellcs/port-checker
-[![npm](https://img.shields.io/npm/v/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
-[![downloads](https://img.shields.io/npm/dm/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
-[![license](https://img.shields.io/npm/l/@raphaellcs/port-checker)](https://www.npmjs.com/package/@raphaellcs/port-checker)
+[![npm](https://img.shields.io/npm/v/@raphaellcs/port-checker)](https://www.npmjs.org/package/@raphaellcs/port-checker)
+[![downloads](https://img.shields.io/npm/dm/@raphaellcs/port-checker)](https://www.npmjs.org/package/@raphaellcs/port-checker)
+[![license](https://img.shields.io/npm/l/@raphaellcs/port-checker)](https://www.npmjs.org/package/@raphaellcs/port-checker)
+[![GitHub stars](https://img.shields.io/github/stars/RaphaelLcs-financial/port-checker?style=social)](https://github.com/RaphaelLcs-financial/port-checker/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/RaphaelLcs-financial/port-checker)](https://github.com/RaphaelLcs-financial/port-checker/issues)
 
 > 端口占用检查工具 - 快速查看端口占用情况
+
+## ⭐ 赞助
+
+如果这个工具对你有帮助，请给个 Star ⭐️ 或者考虑[赞助我](https://github.com/sponsors/RaphaelLcs-financial)！
 
 ## 🚀 功能
 
